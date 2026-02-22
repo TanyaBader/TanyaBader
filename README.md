@@ -6,7 +6,7 @@ My name is Tanya and I'm a QA engineer. living in Novosibirsk
 
 ## :hammer_and_wrench: Skills
 -  API
--  Devtools, Postman
+-  Devtools, Postman, Charles Proxy
 -  Linux, Docker
 -  SQL, Git
 
